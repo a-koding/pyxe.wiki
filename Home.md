@@ -39,3 +39,4 @@ Navigate to pyxe-master open terminal inside the folder and
  ![3](https://github.com/a-koding/pentscript/blob/master/ur3.png)
  ![4](https://github.com/a-koding/pentscript/blob/master/ur4.png)
  Step 9: You can try windows command on it enter terminate in the shell to close the connection. 
+    Educational purposes only. Stay Legal.
