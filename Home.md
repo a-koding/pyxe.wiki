@@ -28,3 +28,11 @@ Navigate to pyxe-master open terminal inside the folder and
  Step 5 : 
  Change your ngrok token(y/N)? : N
 ![tok](https://github.com/a-koding/pentscript/blob/master/Screenshot%20from%202018-02-26%2020-04-46.png)
+
+ Step 6 : Enter the port number to be opened in linux to receive the connection : 
+![url](https://github.com/a-koding/pentscript/blob/master/url2.png)
+
+ Step 7: You can find **clienttcp.exe **at _/dist/clienttcp.exe_
+ https://github.com/a-koding/pentscript/blob/master/url1.png
+
+ Step 8: Copy to the targeted System and run you will get back the reverse shell and Never close the ngrok terminal  you will loose the connection.
