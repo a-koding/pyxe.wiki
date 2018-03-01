@@ -34,7 +34,7 @@ Navigate to pyxe-master open terminal inside the folder and
 ![url](https://github.com/a-koding/pentscript/blob/master/url2.png)
 
  Step 7: You can find **clienttcp.exe **at _/dist/clienttcp.exe_
- https://github.com/a-koding/pentscript/blob/master/url1.png
+ ![asd](https://github.com/a-koding/pentscript/blob/master/url1.png)
 
  Step 8: Copy to the targeted System and run you will get back the reverse shell and Never close the ngrok terminal      you will loose the connection.   
  ![3](https://github.com/a-koding/pentscript/blob/master/ur3.png)
